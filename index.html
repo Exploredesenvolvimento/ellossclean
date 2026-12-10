@@ -121,6 +121,7 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
 .info p{margin:0 0 22px;color:#B9BDC2;max-width:32ch;font-size:15.5px}
 .info .row{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 .side{justify-self:end;text-align:right;max-width:290px}
+@media(min-width:1001px){.info,.side{align-self:end;padding-bottom:clamp(0px,calc(9vw - 92px),60px)}}
 .atl2{display:inline-block;padding:8px 0;margin-top:2px;color:var(--o);font-weight:800;text-underline-offset:4px}
 .side h1{font-size:clamp(19px,1.7vw,23px);line-height:1.15;letter-spacing:-.015em}
 .side p{color:#B9BDC2;font-size:14px;margin:8px 0 18px}
@@ -147,7 +148,8 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
 .hero::before{content:"";position:absolute;left:50%;top:45%;width:min(70vw,900px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(232,106,44,.28),rgba(232,106,44,0) 62%);pointer-events:none}
 @media(max-width:1000px){.ing.far,.ing.near{display:none}.ing{width:40px!important}}
 @media(max-width:600px){.ings{display:none}}
-.base{position:relative;z-index:1;background:#fff;color:var(--k);margin:0 -5vw;padding:clamp(36px,4vw,52px) 5vw}
+.base{position:relative;z-index:1;background:none;color:#fff;margin:clamp(20px,3vw,40px) 0 0;padding:clamp(22px,2.4vw,30px) 0 clamp(26px,3vw,40px);border-top:1px solid rgba(255,255,255,.1)}
+.base .facts2{padding-bottom:0}.base .facts2 span{color:#9EA2A7}
 .base .wrap{display:flex;justify-content:center;gap:clamp(24px,6vw,90px);flex-wrap:wrap;text-align:center}
 .base b{display:block;font-weight:900;font-size:clamp(18px,1.8vw,22px)}
 .facts2{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-content:center;gap:clamp(18px,6vw,90px);padding-bottom:16px}
@@ -254,37 +256,21 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
 .ben li{font-size:12.5px;font-weight:600;padding:6px 11px;border-radius:999px;border:1px solid color-mix(in srgb,var(--f) 22%,transparent)}
 .ben a{margin-top:auto;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--f) 16%,transparent);font-weight:700;font-size:14.5px;text-decoration:none;display:flex;justify-content:space-between;align-items:center}
 .ben a i{width:34px;height:34px;border-radius:50%;background:var(--o);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800}
-.quote{margin-top:clamp(36px,5vw,60px);background:#fff;border-radius:28px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);overflow:hidden;box-shadow:0 30px 60px rgba(80,30,0,.25)}
-.qside{background:var(--k);color:#fff;padding:clamp(24px,3vw,40px)}
-.qside h3{font-size:clamp(26px,2.6vw,36px);text-transform:uppercase}
-.qh{color:#9EA2A7;font-size:14.5px;margin:10px 0 26px}
-.qdots{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:q}
-.qdots li{counter-increment:q;display:flex;align-items:center;gap:12px;font-weight:600;font-size:14.5px;color:#6E7378;transition:color .3s}
-.qdots li::before{content:counter(q);width:30px;height:30px;border-radius:50%;border:2px solid #34373C;display:grid;place-items:center;font-weight:800;font-size:13px;transition:all .3s}
-.qdots li.on{color:#fff}.qdots li.on::before{background:var(--o);border-color:var(--o);color:#111214}
-.qdots li.ok{color:#B9BDC2}.qdots li.ok::before{content:"✓";background:#26292D;border-color:#26292D;color:var(--t)}
-.qsteps{padding:clamp(24px,3vw,40px);position:relative;display:flex;flex-direction:column}
-.qnote{margin-top:auto;padding-top:22px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13.5px;color:var(--soft)}
-.qnote span{display:flex;align-items:center;gap:8px}.qnote span::before{content:"";width:18px;height:18px;border-radius:50%;background:#E7F6EC url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E7A45' stroke-width='3'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
-.qs legend{margin-bottom:22px}.qs .ch button{min-height:52px;padding:0 22px;font-size:15.5px}
-.qs{display:none;border:0;padding:0;margin:0}
-.qs.on{display:block;animation:qin .45s cubic-bezier(.2,.8,.2,1)}
-@keyframes qin{from{opacity:0;transform:translateX(24px)}}
-.qs legend,.qs h4{font-family:Bitter,Georgia,serif;font-weight:800;font-size:clamp(22px,2vw,28px);margin:0 0 18px;padding:0;color:var(--k)}
-.ch{display:flex;flex-wrap:wrap;gap:8px}
-.ch button{min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid #E1DDD7;background:#fff;color:var(--k);font:600 15px Inter,sans-serif;cursor:pointer;transition:background .2s,border-color .2s,transform .2s,color .2s}
-.ch button:hover{border-color:var(--k)}
-.ch button[aria-pressed=true]{background:var(--k);border-color:var(--k);color:#fff}
-.qnav{display:flex;align-items:center;gap:16px;margin-top:24px}
-.qnav .back{border:0;background:none;font:600 14px Inter,sans-serif;color:var(--soft);cursor:pointer;padding:12px 0;text-decoration:underline;text-underline-offset:4px}
-.bk{background:var(--k);color:#fff}.bk[disabled]{opacity:.35;cursor:not-allowed}
-.qe{display:grid;gap:6px;font-weight:600;font-size:13.5px;color:var(--soft);margin-bottom:16px}
-.qe input{min-height:48px;border-radius:14px;border:1.5px solid #E1DDD7;padding:0 14px;font:500 16px Inter,sans-serif}
-.qe input:focus{outline:none;border-color:var(--k)}
-.qprev{background:#E7F6EC;border-radius:18px 18px 18px 6px;padding:14px 16px;margin-bottom:18px}
-.qprev span{font-size:12px;font-weight:700;color:#1E7A45}
-.qprev p{margin:4px 0 0;font-size:14px;color:#123B24;white-space:pre-line;line-height:1.5}
-@media(max-width:860px){.ath{grid-template-columns:1fr;margin-bottom:90px}.bens{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 calc(-1*max(5vw,16px));padding:90px max(5vw,16px) 6px;margin-top:-90px;scrollbar-width:none}.bens::-webkit-scrollbar{display:none}.ben{flex:0 0 78%;scroll-snap-align:start}.ben .bp{height:200px;margin-top:-60px}.ben img{max-height:215px}.quote{grid-template-columns:1fr}.qdots{grid-template-columns:repeat(4,auto);gap:8px}.qdots li{font-size:0;gap:0}.qh{margin-bottom:18px}}
+.quote{margin-top:clamp(44px,6vw,80px);padding-top:clamp(28px,3vw,40px);border-top:3px solid var(--k)}
+.qlead{font-family:Bitter,Georgia,serif;font-style:italic;font-size:clamp(17px,1.6vw,21px);margin:0 0 14px;color:var(--k)}
+.qfrase{font-family:Bitter,Georgia,serif;font-weight:900;font-size:clamp(30px,4.6vw,66px);line-height:1.18;letter-spacing:-.025em;color:var(--k);margin:0;max-width:22ch}
+.qsel{display:inline-block;position:relative}
+.qsel select{appearance:none;-webkit-appearance:none;font:inherit;letter-spacing:inherit;color:#fff;background:none;border:0;border-bottom:.09em solid var(--k);border-radius:0;padding:0 .7em 0 0;margin:0;cursor:pointer;max-width:100%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23111214' stroke-width='2.4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .08em center;background-size:.42em auto;transition:color .2s}
+.qsel select:hover{color:#FFE7D6}
+.qsel select:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.qsel option{font:16px Inter,sans-serif;color:#111214}
+.qfoot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:clamp(26px,3vw,40px)}
+.qemp input{min-height:52px;width:min(340px,80vw);padding:0 20px;border-radius:999px;border:2px solid var(--k);background:transparent;font:600 15px Inter,sans-serif;color:var(--k)}
+.qemp input::placeholder{color:#5A2A10}
+.qemp input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.quote .btn.bk{background:var(--k);color:#fff;min-height:52px}
+@media(max-width:700px){.qfrase{max-width:none}.qfoot{flex-direction:column;align-items:stretch}.qemp input{width:100%}.quote .btn{justify-content:center}}
+@media(max-width:860px){.ath{grid-template-columns:1fr;margin-bottom:90px}.bens{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 calc(-1*max(5vw,16px));padding:90px max(5vw,16px) 6px;margin-top:-90px;scrollbar-width:none}.bens::-webkit-scrollbar{display:none}.ben{flex:0 0 78%;scroll-snap-align:start}.ben .bp{height:200px;margin-top:-60px}.ben img{max-height:215px}}
 </style>
 <section class="band atac grain" id="atacado"><div class="wrap">
   <div class="ath">
@@ -297,15 +283,9 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
     <article class="ben" style="--c:#6FC3C4;--f:#111214"><div class="bp"><img src="img/upglass-5l.webp" alt="" loading="lazy" decoding="async"></div><b>Entrega agendada</b><span>No dia e no horário que a sua operação precisa.</span><ul><li>Dia combinado</li><li>Horário marcado</li></ul><a href="#quote">Pedir cotação<i>+</i></a></article>
   </div>
   <form class="quote" id="quote" novalidate>
-    <div class="qside"><h3>Monte sua cotação</h3><p class="qh">Três perguntas rápidas. A resposta chega no seu WhatsApp.</p>
-      <ol class="qdots" id="qdots"><li class="on">Seu negócio</li><li>Produtos</li><li>Frequência</li><li>Enviar</li></ol></div>
-    <div class="qsteps">
-      <fieldset class="qs on"><legend>Qual é o seu negócio?</legend><div class="ch" data-k="neg" data-one="1"><button type="button">Restaurante</button><button type="button">Escritório</button><button type="button">Condomínio</button><button type="button">Clínica ou salão</button><button type="button">Hotel</button><button type="button">Comércio</button><button type="button">Outro</button></div></fieldset>
-      <fieldset class="qs"><legend>O que você precisa?</legend><div class="ch" data-k="itens"><button type="button">Papel higiênico</button><button type="button">Papel toalha</button><button type="button">Sacos de lixo</button><button type="button">Descartáveis</button><button type="button">Químicos de limpeza</button><button type="button">Dispensers</button><button type="button">Utensílios</button></div><div class="qnav"><button type="button" class="btn bk qnext" disabled>Continuar</button><button type="button" class="back">Voltar</button></div></fieldset>
-      <fieldset class="qs"><legend>Com que frequência?</legend><div class="ch" data-k="freq" data-one="1"><button type="button">Semanal</button><button type="button">Quinzenal</button><button type="button">Mensal</button><button type="button">Só uma vez</button></div><div class="qnav"><button type="button" class="back">Voltar</button></div></fieldset>
-      <div class="qs"><h4>Pronto. Confira e envie.</h4><label class="qe">Nome da empresa (opcional)<input id="qemp" autocomplete="organization"></label><div class="qprev"><span>Sua mensagem</span><p id="qmsg"></p></div><div class="qnav" style="margin-top:0"><a class="btn bo" id="qsend" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a><button type="button" class="back">Voltar</button></div></div>
-      <p class="qnote"><span>Sem compromisso</span><span>Resposta pelo WhatsApp</span><span>Condições para empresas</span></p>
-    </div>
+    <p class="qlead">Monte sua cotação em uma frase</p>
+    <p class="qfrase">Tenho <label class="qsel"><span class="sr">Seu negócio</span><select id="qNeg"><option value="Restaurante">um restaurante</option><option value="Escritório">um escritório</option><option value="Condomínio">um condomínio</option><option value="Clínica ou salão">uma clínica ou salão</option><option value="Hotel">um hotel</option><option value="Comércio">um comércio</option><option value="Outro">outro tipo de negócio</option></select></label> e preciso de <label class="qsel"><span class="sr">Produto</span><select id="qIt"><option value="papel higiênico">papel higiênico</option><option value="papel toalha">papel toalha</option><option value="sacos de lixo">sacos de lixo</option><option value="descartáveis">descartáveis</option><option value="produtos de limpeza">produtos de limpeza</option><option value="dispensers">dispensers</option><option value="um pouco de tudo">um pouco de tudo</option></select></label> <label class="qsel"><span class="sr">Frequência</span><select id="qFr"><option value="toda semana">toda semana</option><option value="a cada 15 dias">a cada 15 dias</option><option value="todo mês">todo mês</option><option value="só desta vez">só desta vez</option></select></label>.</p>
+    <div class="qfoot"><label class="qemp"><span class="sr">Nome da empresa (opcional)</span><input id="qemp" autocomplete="organization" placeholder="Nome da empresa (opcional)"></label><a class="btn bk" id="qsend" href="#" target="_blank" rel="noopener">Pedir cotação no WhatsApp</a></div>
   </form>
 </div></section>
 
@@ -364,10 +344,6 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
 </style>
 <div class="big" aria-hidden="true">
   <p class="word">PRODUTOS</p>
-  <img class="pp" data-s="-.18" src="img/upglass-500.webp" alt="" style="left:13%;top:2%;width:clamp(44px,5vw,80px);rotate:-14deg">
-  <img class="pp" data-s=".12" src="img/rolao-dupla.webp" alt="" style="left:40%;top:30%;width:clamp(130px,15vw,230px);rotate:6deg">
-  <img class="pp" data-s="-.1" src="img/multisec.webp" alt="" style="right:14%;top:-4%;width:clamp(50px,5.5vw,86px);rotate:18deg">
-  <img class="pp" data-s=".2" src="img/toalha-comfort.webp" alt="" style="right:2%;top:46%;width:clamp(110px,12vw,190px);rotate:-8deg">
 </div>
 <section class="band cat" id="produtos" style="padding-top:clamp(30px,4vw,56px)"><div class="wrap">
   <div class="head">
@@ -431,7 +407,7 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
 .seg button{min-height:40px;padding:0 18px;border-radius:999px;border:0;background:none;color:#A9ADB2;font:700 14px Inter,sans-serif;cursor:pointer;transition:background .25s,color .25s}
 .seg button[aria-pressed=true]{background:#fff;color:#111214}
 .sw{display:flex;align-items:center;gap:8px}
-.sw button{width:30px;height:30px;border-radius:50%;border:2px solid transparent;background:var(--sw);cursor:pointer;box-shadow:inset 0 0 0 2px rgba(255,255,255,.15);transition:transform .2s,border-color .2s;padding:0}
+.sw button{width:36px;height:36px;border-radius:50%;border:2px solid transparent;background:var(--sw);cursor:pointer;box-shadow:inset 0 0 0 2px rgba(255,255,255,.15);transition:transform .2s,border-color .2s;padding:0}
 .sw button:hover{transform:scale(1.12)}
 .sw button[aria-pressed=true]{border-color:#fff;transform:scale(1.12)}
 .swl{font-size:13px;color:#A9ADB2;min-width:150px}
@@ -791,7 +767,7 @@ const items = [
   ['Pano multiuso Multisec', 'Limpeza', 'multisec', 'Rolo com 25 panos de 20 cm', '#111214', '#fff'],
   ['Lixeira com pedal Perfect Pro', 'Utensílios', 'lixeira-perfect', 'Linha profissional, vários tamanhos', '#E86A2C', '#111214'],
   ['Mop giratório Safe Pro', 'Utensílios', 'mop-safe-pro', 'Linha profissional. Também Mop 360, vassouras e panos', '#6FC3C4', '#111214'],
-  ['Sacos de lixo', 'Sacos de lixo', 'saco-preto', 'De 20 a 240 litros, comum ou reforçado, fardo com 100 unidades', '#111214', '#fff'],
+  ['Sacos de lixo', 'Sacos de lixo', 'fardo-saco', 'De 20 a 240 litros, comum ou reforçado, fardo com 100 unidades', '#F1EFEC', '#111214'],
   ['Sacos plásticos picotados em rolo', 'Descartáveis', '', 'Plast Roma, rolos de 300 a 350 unidades', '#6FC3C4', '#111214', 2],
   ['Dispenser papel toalha City', 'Dispensers', 'disp-city', 'Kit de instalação incluso', '#111214', '#fff'],
   ['Dispenser papel higiênico cai-cai', 'Dispensers', 'disp-caicai', 'Branco, para folha intercalada', '#E86A2C', '#111214'],
@@ -822,7 +798,7 @@ const prog = () => {
   const vis = Math.max(1, Math.round(rail.clientWidth / (rail.children[0].offsetWidth + 16)));
   $('barI').style.width = Math.min(100, vis / n * 100) + '%';
   $('barI').style.transform = 'translateX(' + (f * (100 / Math.min(1, vis / n) - 100)) + '%)';
-  const first = Math.min(n, Math.round(f * (n - vis)) + 1);
+  const first = Math.max(1, Math.min(n, Math.round(f * Math.max(0, n - vis)) + 1));
   $('cnt').textContent = String(first).padStart(2, '0') + ' / ' + String(n).padStart(2, '0');
 };
 rail.addEventListener('scroll', prog, { passive: true }); addEventListener('resize', prog); prog();
@@ -848,7 +824,7 @@ $('qvA').onclick = () => { lista[qvN] = (lista[qvN] || 0) + qvQ; renderList(); t
 let lista = {};
 try { lista = JSON.parse(localStorage.getItem('elloos-lista') || '{}') || {}; } catch (e) { lista = {}; }
 const save = () => { try { localStorage.setItem('elloos-lista', JSON.stringify(lista)); } catch (e) {} };
-const imgOf = n => n.startsWith('Sacos de lixo') ? 'saco-preto' : (items.find(i => i[0] === n) || [])[2];
+const imgOf = n => n.startsWith('Sacos de lixo') ? 'fardo-saco' : (items.find(i => i[0] === n) || [])[2];
 const count = () => Object.values(lista).reduce((a, b) => a + b, 0);
 function syncAdds() { document.querySelectorAll('.add').forEach(b => { const n = lista[b.dataset.n]; b.classList.toggle('ok', !!n); b.textContent = n ? n + 'x' : '+'; }); }
 let tt;
@@ -920,29 +896,22 @@ $('lbX').onclick = () => $('lb').close(); $('lbP').onclick = () => lbShow(gi - 1
 $('lb').addEventListener('click', e => { if (e.target === $('lb')) $('lb').close(); });
 $('lb').addEventListener('keydown', e => { if (e.key === 'ArrowLeft') lbShow(gi - 1); if (e.key === 'ArrowRight') lbShow(gi + 1); });
 
-/* Cotação de atacado em passos */
-const qs = {}, steps = [...document.querySelectorAll('.qs')], dots = [...document.querySelectorAll('#qdots li')];
-let qi = 0;
-const go = n => { qi = n; steps.forEach((x, i) => x.classList.toggle('on', i === n)); dots.forEach((d, i) => { d.classList.toggle('on', i === n); d.classList.toggle('ok', i < n); }); };
-const qmsg = () => {
-  const neg = (qs.neg || [])[0], it = qs.itens || [], fr = (qs.freq || [])[0], emp = $('qemp').value.trim();
+/* Cotação de atacado em uma frase */
+const qSels = ['qNeg', 'qIt', 'qFr'].map($);
+const fitSel = el => { const m = document.createElement('span'); m.style.cssText = 'position:absolute;visibility:hidden;white-space:pre;font:inherit;letter-spacing:inherit'; m.textContent = el.options[el.selectedIndex].text; el.parentNode.appendChild(m); el.style.width = 'calc(' + m.offsetWidth + 'px + .8em)'; m.remove(); };
+const qupd = () => {
+  const neg = $('qNeg').value, emp = $('qemp').value.trim();
   let m = 'Olá! Quero conhecer as condições de atacado da Elloos.';
-  if (emp || neg) m += '\nEmpresa: ' + [emp, neg].filter(Boolean).join(', ');
-  if (it.length) m += '\nPreciso de: ' + it.join(', ');
-  if (fr) m += '\nFrequência: ' + fr;
-  return m;
+  m += '\nEmpresa: ' + [emp, neg].filter(Boolean).join(', ');
+  m += '\nPreciso de: ' + $('qIt').value;
+  m += '\nFrequência: ' + $('qFr').value;
+  $('qsend').href = wa(m);
+  qSels.forEach(fitSel);
 };
-const qupd = () => { const m = qmsg(); $('qmsg').textContent = m; $('qsend').href = wa(m); document.querySelector('.qnext').disabled = !(qs.itens || []).length; };
-document.querySelectorAll('.quote .ch button').forEach(b => b.setAttribute('aria-pressed', 'false'));
-document.querySelectorAll('.quote .ch').forEach(g => g.addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  const k = g.dataset.k, v = b.textContent;
-  if (g.dataset.one) { g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); qs[k] = [v]; qupd(); setTimeout(() => go(qi + 1), 320); }
-  else { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); qs[k] = [...g.querySelectorAll('[aria-pressed=true]')].map(x => x.textContent); qupd(); }
-}));
-document.querySelector('.qnext').onclick = () => go(2);
-document.querySelectorAll('.quote .back').forEach(b => b.onclick = () => go(Math.max(0, qi - 1)));
-$('qemp').addEventListener('input', qupd); $('quote').addEventListener('submit', e => e.preventDefault()); qupd();
+const setNeg = v => { const o = [...$('qNeg').options].find(x => x.value === v); if (o) { $('qNeg').value = v; qupd(); } };
+qSels.forEach(x => x.addEventListener('change', qupd));
+$('qemp').addEventListener('input', qupd); $('quote').addEventListener('submit', e => e.preventDefault());
+document.fonts && document.fonts.ready.then(qupd); addEventListener('resize', qupd, { passive: true }); qupd();
 
 /* Sacos de lixo */
 {
@@ -1007,7 +976,7 @@ panes.innerHTML = emp.map((p, i) =>
 const open = el => [...panes.children].forEach(x => x.setAttribute('aria-expanded', x === el));
 panes.addEventListener('click', e => {
   const a = e.target.closest('a.go');
-  if (a) { const g = document.querySelector('.ch[data-k=neg]'); const b = [...g.querySelectorAll('button')].find(x => x.textContent === a.dataset.neg); if (b) { go(0); b.click(); } return; }
+  if (a) { setNeg(a.dataset.neg); return; }
   const p = e.target.closest('.pane'); if (p) open(p);
 });
 panes.addEventListener('mouseover', e => { const p = e.target.closest('.pane'); if (p && matchMedia('(hover:hover)').matches) open(p); });
