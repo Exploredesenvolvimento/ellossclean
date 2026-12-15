@@ -94,7 +94,7 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
   <a class="logo" href="#inicio" aria-label="Elloos Clean, início"><svg viewBox="16 8 552 196"><use href="#lg"/></svg></a>
   <nav aria-label="Seções"><a href="#atacado">Atacado</a><a href="#produtos">Produtos</a><a href="#sacos">Sacos de lixo</a><a href="#dispensers">Dispensers</a><a href="#empresas">Para empresas</a><a href="#loja">A loja</a></nav>
   <a class="btn bo wa" data-msg="Olá! Vim pelo site e quero fazer um pedido." href="#"><span class="lg-only">Pedir no&nbsp;</span>WhatsApp</a>
-  <details class="mm"><summary aria-label="Menu"><i></i></summary><div><a href="#atacado">Atacado</a><a href="#produtos">Produtos</a><a href="#sacos">Sacos de lixo</a><a href="#rolao">Destaque</a><a href="#dispensers">Dispensers</a><a href="#empresas">Para empresas</a><a href="#loja">A loja</a></div></details>
+  <details class="mm"><summary aria-label="Menu"><i></i></summary><div><a href="#atacado">Atacado</a><a href="#produtos">Produtos</a><a href="#sacos">Sacos de lixo</a><a href="#rolao">Papel rolão</a><a href="#dispensers">Dispensers</a><a href="#empresas">Para empresas</a><a href="#loja">A loja</a></div></details>
 </div></header>
 
 <style>
@@ -158,7 +158,7 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
 .facts2 div{display:flex;align-items:baseline;gap:8px}
 .facts2 b{font-family:Bitter,Georgia,serif;font-weight:900;font-style:italic;font-size:clamp(22px,2.4vw,32px);color:var(--o);line-height:1}
 .facts2 span{font-size:13px;color:var(--soft);line-height:1.2}
-@media(max-width:700px){.facts2{gap:14px}.facts2 div{flex-direction:column;gap:2px}.facts2 span{font-size:12px}}
+@media(max-width:700px){.facts2{gap:10px}.facts2 div{flex-direction:column;gap:2px}.facts2 b{font-size:21px}.facts2 span{font-size:12px}}
 .brands{overflow:hidden;border-top:1px solid #ECEAE6;padding-top:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .brands .bt{display:flex;gap:clamp(28px,5vw,64px);width:max-content;animation:run 30s linear infinite}
 .brands span{font-family:Bitter,Georgia,serif;font-weight:800;font-style:italic;font-size:clamp(16px,1.6vw,20px);color:#A9ADB2;white-space:nowrap}
@@ -226,6 +226,14 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
 .why .pic::after{background:radial-gradient(ellipse,rgba(17,18,20,.35),rgba(17,18,20,0) 70%)}
 .why .pic img{filter:drop-shadow(0 34px 26px rgba(17,18,20,.35))}
 .why .btn{background:var(--k);color:#fff;box-shadow:none}
+
+/* Método sem ícones: só título e texto, separados por linha */
+.pts{gap:0}
+.pts li{display:block;padding:14px 0;border-top:2px solid rgba(17,18,20,.18)}
+.pts li:last-child{border-bottom:2px solid rgba(17,18,20,.18)}
+.pts i{display:none}
+.pts b{font-size:clamp(20px,1.7vw,24px)}
+.pts span{font-size:15.5px}
 </style>
 <section class="band why grain"><div class="wrap">
   <div class="pic"><div class="slot" id="slot"></div><img class="mob" src="img/upglass-5l.webp" alt="Limpa vidros Up Glass Nobre, galão de 5 litros" loading="lazy" decoding="async"></div>
@@ -248,7 +256,7 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
 .bens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .ben{--c:var(--k);--f:#fff;position:relative;background:var(--c);color:var(--f);border-radius:28px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),0 30px 50px -20px rgba(80,30,0,.35);padding:0 26px 24px;display:flex;flex-direction:column}
 .ben .bp{position:relative;height:250px;margin-top:-70px;display:grid;place-items:end center}
-.ben .bp::before{content:"";position:absolute;left:50%;top:44%;width:78%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.32),rgba(255,255,255,0) 62%);pointer-events:none}
+.ben .bp::before{display:none;content:"";position:absolute;left:50%;top:44%;width:78%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.32),rgba(255,255,255,0) 62%);pointer-events:none}
 .ben .bp::after{content:"";position:absolute;left:50%;bottom:-4px;width:60%;height:18px;translate:-50% 0;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.4),rgba(0,0,0,0) 70%);transition:scale .5s,opacity .5s}
 .ben img{position:relative;z-index:1;max-height:270px;max-width:88%;width:auto;object-fit:contain;filter:drop-shadow(0 22px 18px rgba(0,0,0,.3));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .ben:hover img{transform:translateY(-10px) rotate(-4deg)}.ben:hover .bp::after{scale:.75;opacity:.6}
@@ -418,6 +426,7 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
 .sadd{min-height:50px;padding:0 20px;border-radius:999px;border:1.5px solid #3A3D42;background:none;color:#fff;font:700 15px Inter,sans-serif;cursor:pointer}
 .sadd:hover{border-color:#fff}
 @media(max-width:860px){.shd{grid-template-columns:1fr}.sread{text-align:left}.sstage{--H:120px}.sline{gap:2px}.bg span{font-size:11.5px}.sbar2{flex-direction:column;align-items:stretch}.sact .btn,.sadd{flex:1}}
+@media(max-width:520px){.sact{flex-direction:column;align-items:stretch}.sact .btn,.sadd{justify-content:center;width:100%}}
 </style>
 <section class="band sacos" id="sacos"><div class="wrap">
   <div class="shd">
@@ -448,7 +457,7 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
   <div class="archbox">
     <svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="sc" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs><circle cx="100" cy="100" r="98" fill="#E86A2C"/><text><textPath href="#sc">100% CELULOSE VIRGEM · LINHA NOBRE · </textPath></text><text x="100" y="112" text-anchor="middle" style="font:900 34px Bitter,serif;fill:#fff">100%</text></svg>
     <img id="fI" src="img/rolao-gray.webp" alt="Papel higiênico rolão Nobre" loading="lazy" decoding="async">
-    <div class="arch"><b>Linha Nobre</b><span>Goedert Group</span></div>
+    <div class="arch"><b>Linha Nobre</b></div>
   </div>
 </div></section>
 
@@ -628,7 +637,7 @@ h2.in .wd>span,.no-io .wd>span{transform:none}
     <div class="fl2"><svg viewBox="16 8 552 196" aria-hidden="true"><use href="#lg"/></svg><p style="margin-top:10px">Higiene e limpeza para empresas.<br>Atacado e varejo em Volta Redonda.</p></div>
     <div><b>Loja</b><p>Av. Amaral Peixoto, 920, Centro<br>Volta Redonda, RJ<br>Em frente ao Posto JK</p></div>
     <div><b>Pedidos</b><p>WhatsApp: <span id="waT"></span><br>Instagram: <a href="https://www.instagram.com/elloosclean/" target="_blank" rel="noopener">@elloosclean</a></p></div>
-    <div><b>Navegue</b><p><a href="#atacado">Atacado</a><br><a href="#produtos">Produtos</a><br><a href="#sacos">Sacos de lixo</a><br><a href="#rolao">Destaque</a><br><a href="#dispensers">Dispensers</a><br></p></div>
+    <div><b>Navegue</b><p><a href="#atacado">Atacado</a><br><a href="#produtos">Produtos</a><br><a href="#sacos">Sacos de lixo</a><br><a href="#rolao">Papel rolão</a><br><a href="#dispensers">Dispensers</a><br></p></div>
   </div>
   <div class="wrap fbar"><span>Elloos Clean, atacado e varejo em higiene e limpeza.</span><a href="#inicio" class="totop">Voltar ao topo</a></div>
   <svg class="giant" viewBox="16 8 552 109" aria-hidden="true"><use href="#lgo"/></svg>
